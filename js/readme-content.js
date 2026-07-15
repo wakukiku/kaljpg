@@ -1,0 +1,3 @@
+const README_CONTENT = `
+...
+`;

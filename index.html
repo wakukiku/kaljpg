@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>💩 Кал.jpg — Главная цифровая помойка</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="bios-screen">
+
+    <pre id="bios-text"></pre>
+
+    <div id="bios-blink">
+        Press any key to continue...
+    </div>
+
+</div>
+<div id="desktop">
+
+    <div class="desktop-icons">
+
+        <div class="desktop-icon" id="icon-kal">
+            <div class="icon">💩</div>
+            <span>Кал.jpg</span>
+        </div>
+
+        <div class="desktop-icon" id="icon-archive">
+            <div class="icon">📁</div>
+            <span>Архив</span>
+        </div>
+
+        <div class="desktop-icon" id="icon-trash">
+            <div class="icon">🗑️</div>
+            <span>Корзина</span>
+        </div>
+
+        <div class="desktop-icon" id="icon-readme">
+            <div class="icon">📄</div>
+            <span>README.TXT</span>
+        </div>
+
+        <div class="desktop-icon" id="icon-ie">
+            <div class="icon">🌐</div>
+            <span>Internet Explorer</span>
+        </div>
+
+    </div>
+
+    <div id="taskbar">
+        <div id="start-menu">
+
+    <div class="start-header">
+        KAL.JPG
+    </div>
+
+    <div class="start-item" id="menu-readme">
+        📄 README
+    </div>
+
+    <div class="start-item" id="menu-archive">
+        📁 Архив
+    </div>
+
+    <div class="start-item" id="menu-telegram">
+        📢 Telegram
+    </div>
+
+    <div class="start-item" id="menu-shutdown">
+        ⏻ Завершение работы
+    </div>
+
+</div>
+        <button id="start-button">Пуск</button>
+
+        <div id="clock">00:00</div>
+
+    </div>
+
+</div>
+<div id="launch-window">
+
+    <div class="launch-title">
+        Запуск программы
+    </div>
+
+    <div class="launch-body">
+
+        <p>Launching KAL.JPG...</p>
+
+        <div class="progress">
+
+            <div id="progress-fill"></div>
+
+        </div>
+
+    </div>
+
+</div>
+<div id="app">
+<!-- Летающий мусор -->
+<div id="floating-container"></div>
+
+<!-- CRT -->
+<div id="scanlines"></div>
+<div id="noise"></div>
+<div id="vignette"></div>
+
+
+
+<!-- Попап -->
+<div id="popup-container"></div>
+
+<header>
+
+    <marquee scrollamount="10">
+        ⚠ ДОБРО ПОЖАЛОВАТЬ В ЦИФРОВУЮ ПОМОЙКУ • МЕМЫ • ВИДЕО • БАЯНЫ • ТУАЛЕТНЫЙ ЮМОР • НЕ ГОВОРИТЕ, ЧТО ВАС НЕ ПРЕДУПРЕЖДАЛИ •
+    </marquee>
+
+    <div class="logo glitch" data-text="КАЛ.JPG">
+        КАЛ.JPG
+    </div>
+
+    <p class="subtitle">
+        Архив цифрового мусора.
+    </p>
+
+    <div class="warning">
+        ⚠ Осторожно: внутри встречается крайне сомнительный юмор.
+    </div>
+
+</header>
+
+<section class="hero">
+
+    <h2>> Что это вообще такое?</h2>
+
+    <p>
+        Здесь собираются мемы, картинки и видео, которые балансируют между
+        "это настолько плохо, что уже смешно" и
+        "зачем я вообще это открыл?".
+    </p>
+
+    <p>
+        Контент намеренно несерьёзный и самоироничный: древние баяны,
+        странные картинки, абсурдные видео и прочий цифровой хаос.
+    </p>
+
+    <a
+        href="https://t.me/rzakimemaki"
+        target="_blank"
+        class="telegram-button"
+        id="telegramButton">
+
+        ► Открыть цифровую помойку
+
+    </a>
+
+</section>
+
+<section class="stats">
+
+    <h2>Статистика</h2>
+
+    <div class="grid">
+
+        <div class="stat">
+            <span id="brainCounter">0</span>
+            <small>потеряно клеток мозга*</small>
+        </div>
+
+        <div class="stat">
+            <span id="lifeCounter">0</span>
+            <small>испорчено вечеров*</small>
+        </div>
+
+        <div class="stat">
+            <span id="memeCounter">0</span>
+            <small>мемов просмотрено*</small>
+        </div>
+
+        <div class="stat">
+            <span id="bayanCounter">0</span>
+            <small>найдено баянов*</small>
+        </div>
+
+    </div>
+
+    <small class="fake">
+        *цифры абсолютно несерьёзные и генерируются для атмосферы.
+    </small>
+
+</section>
+
+<section class="features">
+
+<h2>Что внутри?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📷 Мемы</h3>
+<p>
+Иногда свежие.
+Иногда настолько древние,
+что сами стали историей.
+</p>
+</div>
+
+<div class="card">
+<h3>🎬 Видео</h3>
+<p>
+Короткие ролики,
+после которых хочется спросить:
+"кто вообще это придумал?"
+</p>
+</div>
+
+<div class="card">
+<h3>💀 Абсурд</h3>
+<p>
+Логика покинула чат.
+Остался только хаос.
+</p>
+</div>
+
+<div class="card">
+<h3>📁 Архив</h3>
+<p>
+Цифровой склад странного юмора,
+куда иногда приятно заглянуть.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="ads">
+
+<h2>Антиреклама</h2>
+
+<div class="ad">
+
+<h3>❌ Здесь нет</h3>
+
+<ul>
+
+<li>мотивационных цитат;</li>
+<li>секретов успеха;</li>
+<li>курсов по заработку;</li>
+<li>серьёзной аналитики;</li>
+<li>полезных советов.</li>
+
+</ul>
+
+</div>
+
+<div class="ad">
+
+<h3>✅ Зато есть</h3>
+
+<ul>
+
+<li>самоирония;</li>
+<li>абсурдные мемы;</li>
+<li>странные картинки;</li>
+<li>юмор на любителя;</li>
+<li>контент, который не претендует на серьёзность.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section class="quote">
+
+<h2>Сегодняшний диагноз</h2>
+
+<div id="randomQuote">
+
+Загрузка...
+
+</div>
+
+</section>
+
+<section class="join">
+
+<h2>Ну что?</h2>
+
+<p>
+
+Если тебе по душе странный интернет-юмор,
+возможно, тебе здесь понравится.
+
+</p>
+
+<a
+href="https://t.me/rzakimemaki"
+target="_blank"
+class="join-button">
+
+Подписаться
+
+</a>
+
+</section>
+
+<footer>
+
+<div class="ascii">
+
+<pre>
+
+==================================
+        KAL.JPG v6.66
+==================================
+
+Работает на честном слове.
+
+Оптимизировано
+для очень странного вкуса.
+
+© 2026
+
+</pre>
+
+</div>
+
+<p>
+
+Лучше всего смотрится с включённым CRT-эффектом.
+
+</p>
+
+</footer>
+
+
+</div>
+<div id="mobile-warning">
+
+    <div class="mobile-window">
+
+        <div class="mobile-title">
+
+            KAL.JPG
+
+        </div>
+
+        <div class="mobile-content">
+
+            <h2>💻 Лучше открыть на компьютере</h2>
+
+            <p>
+
+                Этот сайт создавался как имитация Windows 98.
+
+            </p>
+
+            <p>
+
+                На телефоне некоторые функции работают иначе
+                или недоступны.
+
+            </p>
+
+            <div class="mobile-buttons">
+
+    <button
+        id="continue-mobile"
+        class="win98-button">
+
+        Продолжить
+
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="js/window-manager.js"></script>
+<script src="js/readme-content.js"></script>
+<script src="js/archive-content.js"></script>
+<script src="js/desktop-apps.js"></script>
+<script src="js/bios.js"></script>
+<script src="js/konami.js"></script>
+<script src="js/bsod.js"></script>
+<script src="js/virus.js"></script>
+<script src="js/catch-the-poop.js"></script>
+<script src="js/mobile.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
